@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "141482335425",
+    "project_id": "eva-sirh",
+    "storage_bucket": "eva-sirh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141482335425:android:bf3ef82371f5f778df4840",
+        "android_client_info": {
+          "package_name": "com.evaconseil.evasirh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbN3DP0-uTk26iGtQFFOtPH6FjMcMaXAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
